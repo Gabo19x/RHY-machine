@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>💥 RHY-MACHINE</title>
+<link rel="stylesheet" href="./styles/style.css">
+<script type="module" src="./js/index.js"></script>
+</head>
+
+<body>
+<div class="machine">
+
+  <!-- Header -->
+  <div class="header">
+    <div>
+      <div class="logo">RHY-MACHINE</div>
+      <div class="subtitle">· MODEL 003</div>
+    </div>
+    <div class="led" id="led"></div>
+  </div>
+
+  <div class="divider"></div>
+
+  <!-- Acciones basicas -->
+  <div class="transport">
+    <div class="t-controls">
+      <button class="btn" id="playBtn">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+        <span>Play</span>
+      </button>
+
+      <button class="btn" id="stopBtn">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+        <span>Stop</span>
+      </button>
+
+      <button class="btn" id="clearBtn">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 4H8l-7 8 7 8h13a2 2 0 0 0 2-2V6a2 2 0 0 0-2-2z"/><line x1="18" y1="9" x2="12" y2="15"/><line x1="12" y1="9" x2="18" y2="15"/></svg>
+        <span>Limpiar</span>
+      </button>
+
+      <button class="btn" id="downloadBtn">
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+        <span>Descargar</span>
+      </button>
+    </div>
+    
+    <div class="tempo-wrap">
+      <span class="tempo-lbl">Tempo</span>
+      <input type="range" class="tempo-slider" id="tempoSlider" min="60" max="180" value="120"/>
+      <span class="tempo-val" id="tempoVal">120 BPM</span>
+    </div>
+  </div>
+
+  <!-- Numeros de los pasos -->
+  <div class="step-labels" id="stepLabels"></div>
+
+  <!-- Pasos -->
+  <div class="sequencer" id="sequencer"></div>
+
+  <!-- Ejemplos -->
+  <div class="presets">
+    <button class="btn preset-btn" data-preset="techno">Techno</button>
+    <button class="btn preset-btn" data-preset="house">House</button>
+    <button class="btn preset-btn" data-preset="trap">Trap</button>
+    <button class="btn preset-btn" data-preset="breakbeat">Breakbeat</button>
+    <button class="btn preset-btn" data-preset="minimal">Minimal</button>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+</body>
+</html>
